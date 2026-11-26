@@ -1,0 +1,7 @@
+integrated_multimodal_description:
+[Shot 1] Lush 16-bit dark-fantasy Castlevania / Blasphemous style 2D pixel-art gothic cathedral interior background illustration, completely locked static camera, zero pan, zero tilt, zero zoom, zero characters, no floor platform at the bottom edge, no text or watermarks.
+
+Composition:
+Grand ruined dark-obsidian gothic throne nave bathed in ominous blood-moon crimson and deep amethyst light: soaring pointed stone vault ribs, ancient fluted gothic stone pillars carved with skulls, hanging wrought-iron chains and unlit iron chandeliers, high arched tracery windows framing a monumental shattered crimson-and-violet stained-glass rose window in the upper center pouring diagonal ruby and violet godrays down into swirling dark-indigo abbey mist. Tattered ancient royal violet-crimson banners hang high in upper shadows between ruined cloister colonnades.
+
+Style: Rich atmospheric 2D dark-fantasy game environment painting with crisp stone textures, subtle cel/pixel-art clusters, deep obsidian-violet shadows contrasted against glowing blood-crimson stained glass and faint amber candle sconces.

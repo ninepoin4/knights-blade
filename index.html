@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>骑士之剑 — Knight's Blade | 黑曜圣所：断誓王座</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1020'/%3E%3Cpath d='M16 4l4 14-4 4-4-4z' fill='%234de8ff'/%3E%3Crect x='10' y='19' width='12' height='3' fill='%23fbbf24'/%3E%3Crect x='14.5' y='22' width='3' height='6' fill='%2394a3b8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <canvas id="game-canvas" width="640" height="360"></canvas>
+    <div id="crt-overlay" class="crt-overlay"></div>
+
+    <!-- Loading Overlay -->
+    <div id="screen-loading" class="overlay active">
+      <div class="title-card">
+        <div class="crest">⚔</div>
+        <h1>骑士之剑</h1>
+        <p class="subtitle">THE OBSIDIAN SANCTUM</p>
+        <div class="progress-track"><div id="load-bar" class="progress-fill"></div></div>
+        <p id="load-text" class="muted">正在铸造圣剑与圣所资源...</p>
+      </div>
+    </div>
+
+    <!-- Title Screen -->
+    <div id="screen-title" class="overlay">
+      <div class="title-card">
+        <div class="crest">⚔</div>
+        <h1>骑士之剑</h1>
+        <p class="subtitle">KNIGHT'S BLADE · 黑曜圣所：断誓王座</p>
+        <p class="lore">月蚀之夜，孤身骑士艾尔德里克手执苍蓝誓约之剑，踏入被诅咒的黑曜圣所，斩断背誓者莫德雷德的百年枷锁。</p>
+        <div class="menu-buttons">
+          <button id="btn-start" class="btn primary">开始征程 (Enter / 点击)</button>
+          <button id="btn-controls" class="btn">操作指南</button>
+          <button id="btn-settings-title" class="btn">画面与音效设置</button>
+        </div>
+        <div class="quick-keys">
+          <span><b>A/D</b> 移动</span>
+          <span><b>Space/W</b> 跳跃</span>
+          <span><b>J/Z</b> 三段斩</span>
+          <span><b>K/X</b> 暗影闪避</span>
+          <span><b>L/C</b> 弹反</span>
+          <span><b>U/V</b> 苍蓝剑气</span>
+          <span><b>H/Q</b> 圣瓶回血</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-Game HUD -->
+    <div id="hud" class="hud hidden">
+      <div class="hud-top">
+        <div class="hud-left">
+          <div class="knight-badge">⚔</div>
+          <div class="bars">
+            <div class="hp-row">
+              <div class="hp-track">
+                <div id="hud-hp-delay" class="hp-delay"></div>
+                <div id="hud-hp-fill" class="hp-fill"></div>
+              </div>
+              <span id="hud-hp-text" class="hp-text">100 / 100</span>
+            </div>
+            <div class="resource-row">
+              <div class="rune-pips" id="hud-runes" title="符文能量 (U 释放剑气)">
+                <span class="pip"></span><span class="pip"></span><span class="pip"></span>
+              </div>
+              <div class="flask-badge" title="圣瓶 (H 饮用)">
+                🧪 <span id="hud-flasks">3</span>
+              </div>
+              <div class="souls-badge" title="魂晶">
+                ◆ <span id="hud-souls">0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div id="hud-combo" class="combo-badge hidden"><span id="hud-combo-num">0</span> HIT</div>
+          <button id="btn-mute" class="icon-btn" title="静音切换">🔊</button>
+          <button id="btn-pause" class="icon-btn" title="暂停 (Esc)">⏸</button>
+        </div>
+      </div>
+
+      <div id="zone-toast" class="zone-toast hidden">
+        <div id="zone-toast-title" class="zone-title"></div>
+        <div id="zone-toast-sub" class="zone-sub"></div>
+      </div>
+
+      <!-- Boss HP Bar -->
+      <div id="boss-hud" class="boss-hud hidden">
+        <div class="boss-name-row">
+          <span>黑曜守望者 · 莫德雷德</span>
+          <span id="boss-phase-tag" class="phase-tag">第一阶段</span>
+        </div>
+        <div class="boss-hp-track">
+          <div id="boss-hp-delay" class="boss-hp-delay"></div>
+          <div id="boss-hp-fill" class="boss-hp-fill"></div>
+        </div>
+      </div>
+
+      <!-- Touch / On-screen Controls (Mobile / Optional) -->
+      <div id="touch-controls" class="touch-controls hidden">
+        <div class="touch-dpad">
+          <button data-act="left" class="tbtn">◀</button>
+          <button data-act="down" class="tbtn">▼</button>
+          <button data-act="right" class="tbtn">▶</button>
+        </div>
+        <div class="touch-actions">
+          <button data-act="jump" class="tbtn">跳</button>
+          <button data-act="attack" class="tbtn t-atk">斩</button>
+          <button data-act="dash" class="tbtn">闪</button>
+          <button data-act="parry" class="tbtn">反</button>
+          <button data-act="wave" class="tbtn">波</button>
+          <button data-act="heal" class="tbtn">瓶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pause Menu -->
+    <div id="screen-pause" class="overlay">
+      <div class="panel-card">
+        <h2>征程暂停</h2>
+        <div class="menu-buttons">
+          <button id="btn-resume" class="btn primary">继续战斗 (Esc)</button>
+          <button id="btn-checkpoint" class="btn">回到最近篝火</button>
+          <button id="btn-restart-pause" class="btn">从头开始关卡</button>
+          <button id="btn-settings-pause" class="btn">画面与音效设置</button>
+          <button id="btn-to-title" class="btn">返回主标题</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls Modal -->
+    <div id="screen-controls" class="overlay">
+      <div class="panel-card wide">
+        <h2>战斗与操作指南</h2>
+        <div class="controls-grid">
+          <div><b>移动 / 下落平台</b><span>A / D 或 ← / →（S + Space 穿过薄平台）</span></div>
+          <div><b>跳跃（可变高度）</b><span>Space / W / ↑（支持土狼时间与预输入）</span></div>
+          <div><b>誓约三连斩</b><span>J / Z（空中按 S + J 可发动下劈反跳）</span></div>
+          <div><b>暗影闪避</b><span>K / X / Shift（拥有无敌帧，可穿透敌人与弹幕）</span></div>
+          <div><b>盾剑弹反</b><span>L / C（出招瞬间 0.2s 触发完美弹反：反弹弩箭、硬直敌人并回复符文）</span></div>
+          <div><b>苍蓝剑气</b><span>U / V（消耗 1 格符文能量释放穿透剑气）</span></div>
+          <div><b>圣瓶回复 / 点燃篝火</b><span>H / Q 饮用圣瓶回血 · E 点燃并重置篝火</span></div>
+        </div>
+        <button id="btn-controls-back" class="btn primary">返回</button>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="screen-settings" class="overlay">
+      <div class="panel-card">
+        <h2>画面与音效设置</h2>
+        <label class="setting-row">
+          <span>背景音乐音量</span>
+          <input id="opt-bgm" type="range" min="0" max="1" step="0.05" value="0.48" />
+        </label>
+        <label class="setting-row">
+          <span>战斗音效音量</span>
+          <input id="opt-sfx" type="range" min="0" max="1" step="0.05" value="0.78" />
+        </label>
+        <label class="setting-row">
+          <span>复古 CRT 扫描线</span>
+          <input id="opt-crt" type="checkbox" checked />
+        </label>
+        <label class="setting-row">
+          <span>打击镜头震动</span>
+          <input id="opt-shake" type="checkbox" checked />
+        </label>
+        <label class="setting-row">
+          <span>显示触屏虚拟按键</span>
+          <input id="opt-touch" type="checkbox" />
+        </label>
+        <button id="btn-settings-back" class="btn primary">完成</button>
+      </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="screen-gameover" class="overlay">
+      <div class="panel-card death-card">
+        <h2 class="death-title">誓约已碎</h2>
+        <p id="death-cause" class="muted">败于 黑曜守望者</p>
+        <div class="menu-buttons">
+          <button id="btn-respawn" class="btn primary">从最近篝火复活</button>
+          <button id="btn-restart-death" class="btn">重开本关卡</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Victory Summary Screen -->
+    <div id="screen-victory" class="overlay">
+      <div class="panel-card victory-card">
+        <div class="crest gold">✦</div>
+        <h2 class="victory-title">黑曜圣所 · 已解放</h2>
+        <p class="subtitle">STAGE CLEAR — 黎明重临断誓王座</p>
+        <div id="victory-rank" class="rank-badge">S</div>
+        <div class="stats-grid">
+          <div><span>通关耗时</span><b id="stat-time">00:00</b></div>
+          <div><span>完美弹反</span><b id="stat-parry">0</b></div>
+          <div><span>最高连击</span><b id="stat-combo">0</b></div>
+          <div><span>承受伤害</span><b id="stat-dmg">0</b></div>
+          <div><span>隐秘圣物</span><b id="stat-secrets">0 / 2</b></div>
+          <div><span>收集魂晶</span><b id="stat-souls">0</b></div>
+        </div>
+        <div class="menu-buttons">
+          <button id="btn-replay" class="btn primary">再次挑战关卡</button>
+          <button id="btn-victory-title" class="btn">返回主标题</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

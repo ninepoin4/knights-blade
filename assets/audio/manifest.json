@@ -1,0 +1,543 @@
+{
+ "theme": null,
+ "format": "webm",
+ "formats": [
+  "webm",
+  "mp3"
+ ],
+ "sounds": [
+  {
+   "name": "step_1",
+   "file": "step_1.webm",
+   "files": [
+    "step_1.webm",
+    "step_1.mp3"
+   ],
+   "sound": "step/concrete",
+   "dur_s": 0.957,
+   "lufs_max": -16.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 5,
+    "recording": "recording 1 of 5"
+   }
+  },
+  {
+   "name": "step_2",
+   "file": "step_2.webm",
+   "files": [
+    "step_2.webm",
+    "step_2.mp3"
+   ],
+   "sound": "step/concrete",
+   "dur_s": 0.335,
+   "lufs_max": -17.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 5,
+    "recording": "recording 2 of 5"
+   }
+  },
+  {
+   "name": "step_3",
+   "file": "step_3.webm",
+   "files": [
+    "step_3.webm",
+    "step_3.mp3"
+   ],
+   "sound": "step/concrete",
+   "dur_s": 0.858,
+   "lufs_max": -18.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 5,
+    "recording": "recording 3 of 5"
+   }
+  },
+  {
+   "name": "step_4",
+   "file": "step_4.webm",
+   "files": [
+    "step_4.webm",
+    "step_4.mp3"
+   ],
+   "sound": "step/concrete",
+   "dur_s": 0.419,
+   "lufs_max": -18.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 5,
+    "recording": "recording 4 of 5"
+   }
+  },
+  {
+   "name": "jump",
+   "file": "jump.webm",
+   "files": [
+    "jump.webm",
+    "jump.mp3"
+   ],
+   "sound": "recipe/knight_jump",
+   "dur_s": 0.34,
+   "lufs_max": -15.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "land",
+   "file": "land.webm",
+   "files": [
+    "land.webm",
+    "land.mp3"
+   ],
+   "sound": "recipe/knight_land",
+   "dur_s": 0.372,
+   "lufs_max": -18.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "dash",
+   "file": "dash.webm",
+   "files": [
+    "dash.webm",
+    "dash.mp3"
+   ],
+   "sound": "recipe/shadow_dash",
+   "dur_s": 0.341,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "slash1_1",
+   "file": "slash1_1.webm",
+   "files": [
+    "slash1_1.webm",
+    "slash1_1.mp3"
+   ],
+   "sound": "whoosh/blade",
+   "dur_s": 0.391,
+   "lufs_max": -18.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "slash1_2",
+   "file": "slash1_2.webm",
+   "files": [
+    "slash1_2.webm",
+    "slash1_2.mp3"
+   ],
+   "sound": "whoosh/blade",
+   "dur_s": 0.399,
+   "lufs_max": -18.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "slash2_1",
+   "file": "slash2_1.webm",
+   "files": [
+    "slash2_1.webm",
+    "slash2_1.mp3"
+   ],
+   "sound": "sword/swing",
+   "dur_s": 0.479,
+   "lufs_max": -18.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 5,
+    "recording": "recording 4 of 5"
+   }
+  },
+  {
+   "name": "slash2_2",
+   "file": "slash2_2.webm",
+   "files": [
+    "slash2_2.webm",
+    "slash2_2.mp3"
+   ],
+   "sound": "sword/swing",
+   "dur_s": 0.486,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 5,
+    "of": 5,
+    "recording": "recording 5 of 5"
+   }
+  },
+  {
+   "name": "slash3",
+   "file": "slash3.webm",
+   "files": [
+    "slash3.webm",
+    "slash3.mp3"
+   ],
+   "sound": "recipe/heavy_cleave",
+   "dur_s": 0.521,
+   "lufs_max": -16.8,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "plunge",
+   "file": "plunge.webm",
+   "files": [
+    "plunge.webm",
+    "plunge.mp3"
+   ],
+   "sound": "recipe/plunge_dive",
+   "dur_s": 0.448,
+   "lufs_max": -18.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "runeWave",
+   "file": "runeWave.webm",
+   "files": [
+    "runeWave.webm",
+    "runeWave.mp3"
+   ],
+   "sound": "recipe/azure_rune_wave",
+   "dur_s": 0.675,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitFlesh_1",
+   "file": "hitFlesh_1.webm",
+   "files": [
+    "hitFlesh_1.webm",
+    "hitFlesh_1.mp3"
+   ],
+   "sound": "recipe/blade_cut_flesh",
+   "dur_s": 0.319,
+   "lufs_max": -16.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitFlesh_2",
+   "file": "hitFlesh_2.webm",
+   "files": [
+    "hitFlesh_2.webm",
+    "hitFlesh_2.mp3"
+   ],
+   "sound": "recipe/blade_cut_flesh",
+   "dur_s": 0.324,
+   "lufs_max": -14.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitFlesh_3",
+   "file": "hitFlesh_3.webm",
+   "files": [
+    "hitFlesh_3.webm",
+    "hitFlesh_3.mp3"
+   ],
+   "sound": "recipe/blade_cut_flesh",
+   "dur_s": 0.323,
+   "lufs_max": -16.4,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitArmor_1",
+   "file": "hitArmor_1.webm",
+   "files": [
+    "hitArmor_1.webm",
+    "hitArmor_1.mp3"
+   ],
+   "sound": "hit/metal",
+   "dur_s": 0.824,
+   "lufs_max": -16.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitArmor_2",
+   "file": "hitArmor_2.webm",
+   "files": [
+    "hitArmor_2.webm",
+    "hitArmor_2.mp3"
+   ],
+   "sound": "hit/metal",
+   "dur_s": 0.831,
+   "lufs_max": -15.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "hitArmor_3",
+   "file": "hitArmor_3.webm",
+   "files": [
+    "hitArmor_3.webm",
+    "hitArmor_3.mp3"
+   ],
+   "sound": "hit/metal",
+   "dur_s": 0.798,
+   "lufs_max": -15.4,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "parrySuccess",
+   "file": "parrySuccess.webm",
+   "files": [
+    "parrySuccess.webm",
+    "parrySuccess.mp3"
+   ],
+   "sound": "recipe/perfect_parry",
+   "dur_s": 0.762,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "guardBlock_1",
+   "file": "guardBlock_1.webm",
+   "files": [
+    "guardBlock_1.webm",
+    "guardBlock_1.mp3"
+   ],
+   "sound": "shield/block",
+   "dur_s": 0.687,
+   "lufs_max": -18.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "guardBlock_2",
+   "file": "guardBlock_2.webm",
+   "files": [
+    "guardBlock_2.webm",
+    "guardBlock_2.mp3"
+   ],
+   "sound": "shield/block",
+   "dur_s": 0.691,
+   "lufs_max": -18.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "playerHurt",
+   "file": "playerHurt.webm",
+   "files": [
+    "playerHurt.webm",
+    "playerHurt.mp3"
+   ],
+   "sound": "recipe/knight_hurt",
+   "dur_s": 0.418,
+   "lufs_max": -15.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "healFlask",
+   "file": "healFlask.webm",
+   "files": [
+    "healFlask.webm",
+    "healFlask.mp3"
+   ],
+   "sound": "recipe/sacred_flask",
+   "dur_s": 0.9,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "bonfireLit",
+   "file": "bonfireLit.webm",
+   "files": [
+    "bonfireLit.webm",
+    "bonfireLit.mp3"
+   ],
+   "sound": "recipe/bonfire_ignite",
+   "dur_s": 1.243,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pickup",
+   "file": "pickup.webm",
+   "files": [
+    "pickup.webm",
+    "pickup.mp3"
+   ],
+   "sound": "coin/bright",
+   "dur_s": 0.678,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "pitch": "B5"
+  },
+  {
+   "name": "crossbowShot_1",
+   "file": "crossbowShot_1.webm",
+   "files": [
+    "crossbowShot_1.webm",
+    "crossbowShot_1.mp3"
+   ],
+   "sound": "bow/shot",
+   "dur_s": 0.291,
+   "lufs_max": -17.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "crossbowShot_2",
+   "file": "crossbowShot_2.webm",
+   "files": [
+    "crossbowShot_2.webm",
+    "crossbowShot_2.mp3"
+   ],
+   "sound": "bow/shot",
+   "dur_s": 0.29,
+   "lufs_max": -17.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "bossRoar",
+   "file": "bossRoar.webm",
+   "files": [
+    "bossRoar.webm",
+    "bossRoar.mp3"
+   ],
+   "sound": "recipe/mordred_roar",
+   "dur_s": 1.67,
+   "lufs_max": -17.7,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "bossSlam",
+   "file": "bossSlam.webm",
+   "files": [
+    "bossSlam.webm",
+    "bossSlam.mp3"
+   ],
+   "sound": "recipe/obsidian_slam",
+   "dur_s": 0.94,
+   "lufs_max": -20.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "crateBreak_1",
+   "file": "crateBreak_1.webm",
+   "files": [
+    "crateBreak_1.webm",
+    "crateBreak_1.mp3"
+   ],
+   "sound": "recipe/crate_smash",
+   "dur_s": 0.525,
+   "lufs_max": -18.8,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "crateBreak_2",
+   "file": "crateBreak_2.webm",
+   "files": [
+    "crateBreak_2.webm",
+    "crateBreak_2.mp3"
+   ],
+   "sound": "recipe/crate_smash",
+   "dur_s": 0.472,
+   "lufs_max": -18.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "gateSlam",
+   "file": "gateSlam.webm",
+   "files": [
+    "gateSlam.webm",
+    "gateSlam.mp3"
+   ],
+   "sound": "recipe/sanctum_gate",
+   "dur_s": 0.972,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "uiClick",
+   "file": "uiClick.webm",
+   "files": [
+    "uiClick.webm",
+    "uiClick.mp3"
+   ],
+   "sound": "click/soft",
+   "dur_s": 0.094,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "victoryFanfare",
+   "file": "victoryFanfare.webm",
+   "files": [
+    "victoryFanfare.webm",
+    "victoryFanfare.mp3"
+   ],
+   "sound": "win/fanfare",
+   "dur_s": 4.544,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "pitch": "C5"
+  },
+  {
+   "name": "windBed",
+   "file": "windBed.webm",
+   "files": [
+    "windBed.webm",
+    "windBed.flac"
+   ],
+   "sound": "wind/window",
+   "dur_s": 12.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  }
+ ]
+}

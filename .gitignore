@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+raw_assets/*.mp4
+raw_assets/*.autodl.json
+raw_assets/video_work/
+raw_assets/extracted/

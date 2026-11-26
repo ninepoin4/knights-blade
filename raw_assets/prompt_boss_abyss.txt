@@ -1,0 +1,22 @@
+subject_definitions:
+<Picture 1> is the character sheet of <Subject 1>, "Mordred, The Obsidian Warden", a towering cursed knight boss wearing jagged obsidian-black and dark gunmetal gothic plate armor, horned dark-iron crown helmet with glowing crimson eye slit, tattered dark violet-crimson war cloak, and wielding a massive obsidian greatsword carved with glowing crimson rune cracks.
+<Subject 1> is this boss knight performing an overhead ground-slam sword plunge, an airborne leap strike pose, an abyssal roaring phase awakening, and a defeated kneeling collapse in a 2D game sprite animation. <Picture 1> supplies complete armor, horned crown helm, cape, and crimson-runed greatsword design.
+
+summary:
+[reference generation] Generate a pure 90-degree side-profile 2D game boss sprite animation of <Subject 1> facing left on a completely flat chroma-key bright green (#00FF00) background performing ground-pierce slam, aerial leap slam, skyward war roar, and kneeling defeat poses.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for jagged obsidian gothic plate armor, horned crown helmet with glowing crimson eye slit, violet-crimson cloak, and crimson-runed obsidian greatsword; weak_reference for standing pose — replaced sequentially by vertical ground-slam plunge, aerial leap pose, roaring awakening pose, and defeated kneeling pose facing left.
+
+detailed_description:
+Target style: crisp 2D dark-fantasy game boss sprite artwork, bold uniform dark outlines, flat cel-shaded color blocks, minimal two-tone shading, no gradients, no soft glow haze, no motion blur, no anti-aliasing, no cast shadow, no ground line, no text or watermarks.
+
+[Shot 1] Pure 90-degree side profile facing left, locked static full-body shot with generous uniform bright green margin on all four sides, horizontally and vertically centered at identical scale throughout.
+
+0.00 to 0.50 seconds: <Subject 1> raises the massive obsidian greatsword high vertically straight overhead grasped with both gauntleted hands, tip pointing skyward, preparing a ritual ground-pierce strike.
+0.60 to 1.05 seconds: <Subject 1> plunges the greatsword tip straight vertically downward into the floor directly in front of his boots, leaning weight down over the crossguard with cloak flaring outward.
+1.15 to 1.65 seconds: <Subject 1> holds an airborne jumping pose suspended cleanly in the center of frame — both armored knees tucked in mid-air and greatsword raised diagonally high overhead ready to smash down.
+1.80 to 2.35 seconds: <Subject 1> plants both boots wide and throws his chest, shoulders, and horned crown helmet violently upward toward the sky in a furious abyssal war roar, holding the greatsword wide with cloak billowing dramatically.
+2.45 to 3.00 seconds: <Subject 1> drops slowly onto one knee bowed forward in defeat, gripping the pommel of his greatsword planted upright before him with slumped armored shoulders.
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) edge to edge, no floor, no horizon, no cast shadow.

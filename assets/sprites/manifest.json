@@ -1,0 +1,356 @@
+{
+  "entries": [
+    {
+      "key": "knight_idle_0",
+      "url": "./assets/sprites/knight_idle_idle0.png"
+    },
+    {
+      "key": "knight_idle_1",
+      "url": "./assets/sprites/knight_idle_idle1.png"
+    },
+    {
+      "key": "knight_idle_2",
+      "url": "./assets/sprites/knight_idle_idle2.png"
+    },
+    {
+      "key": "knight_idle_3",
+      "url": "./assets/sprites/knight_idle_idle3.png"
+    },
+    {
+      "key": "knight_run_0",
+      "url": "./assets/sprites/knight_run_frame_01.png"
+    },
+    {
+      "key": "knight_run_1",
+      "url": "./assets/sprites/knight_run_frame_02.png"
+    },
+    {
+      "key": "knight_run_2",
+      "url": "./assets/sprites/knight_run_frame_03.png"
+    },
+    {
+      "key": "knight_run_3",
+      "url": "./assets/sprites/knight_run_frame_04.png"
+    },
+    {
+      "key": "knight_run_4",
+      "url": "./assets/sprites/knight_run_frame_05.png"
+    },
+    {
+      "key": "knight_run_5",
+      "url": "./assets/sprites/knight_run_frame_06.png"
+    },
+    {
+      "key": "knight_run_6",
+      "url": "./assets/sprites/knight_run_frame_07.png"
+    },
+    {
+      "key": "knight_run_7",
+      "url": "./assets/sprites/knight_run_frame_08.png"
+    },
+    {
+      "key": "knight_guard",
+      "url": "./assets/sprites/knight_slash_guard.png"
+    },
+    {
+      "key": "knight_slash_1",
+      "url": "./assets/sprites/knight_slash_slash1.png"
+    },
+    {
+      "key": "knight_slash_2",
+      "url": "./assets/sprites/knight_slash_slash2.png"
+    },
+    {
+      "key": "knight_slash_3",
+      "url": "./assets/sprites/knight_slash_slash3.png"
+    },
+    {
+      "key": "knight_dash",
+      "url": "./assets/sprites/knight_slash_dash.png"
+    },
+    {
+      "key": "knight_jump",
+      "url": "./assets/sprites/knight_slash_jump.png"
+    },
+    {
+      "key": "boss_idle_0",
+      "url": "./assets/sprites/boss_mordred_idle0.png"
+    },
+    {
+      "key": "boss_idle_1",
+      "url": "./assets/sprites/boss_mordred_idle1.png"
+    },
+    {
+      "key": "boss_idle_2",
+      "url": "./assets/sprites/boss_mordred_idle2.png"
+    },
+    {
+      "key": "boss_idle_3",
+      "url": "./assets/sprites/boss_mordred_idle3.png"
+    },
+    {
+      "key": "boss_windup",
+      "url": "./assets/sprites/boss_mordred_windup.png"
+    },
+    {
+      "key": "boss_attack",
+      "url": "./assets/sprites/boss_mordred_attack.png"
+    },
+    {
+      "key": "boss_walk_0",
+      "url": "./assets/sprites/boss_mordred_walk0.png"
+    },
+    {
+      "key": "boss_walk_1",
+      "url": "./assets/sprites/boss_mordred_walk1.png"
+    },
+    {
+      "key": "boss_walk_2",
+      "url": "./assets/sprites/boss_mordred_walk2.png"
+    },
+    {
+      "key": "boss_walk_3",
+      "url": "./assets/sprites/boss_mordred_walk3.png"
+    },
+    {
+      "key": "boss_walk_4",
+      "url": "./assets/sprites/boss_mordred_walk4.png"
+    },
+    {
+      "key": "boss_walk_5",
+      "url": "./assets/sprites/boss_mordred_walk5.png"
+    },
+    {
+      "key": "boss_lunge_windup",
+      "url": "./assets/sprites/boss_mordred_lunge_windup.png"
+    },
+    {
+      "key": "boss_lunge",
+      "url": "./assets/sprites/boss_mordred_lunge.png"
+    },
+    {
+      "key": "boss_cleave2",
+      "url": "./assets/sprites/boss_mordred_cleave2.png"
+    },
+    {
+      "key": "boss_stagger",
+      "url": "./assets/sprites/boss_mordred_stagger.png"
+    },
+    {
+      "key": "boss_slam_windup",
+      "url": "./assets/sprites/boss_mordred_slam_windup.png"
+    },
+    {
+      "key": "boss_slam",
+      "url": "./assets/sprites/boss_mordred_slam.png"
+    },
+    {
+      "key": "boss_leap",
+      "url": "./assets/sprites/boss_mordred_leap.png"
+    },
+    {
+      "key": "boss_roar",
+      "url": "./assets/sprites/boss_mordred_roar.png"
+    },
+    {
+      "key": "boss_kneel",
+      "url": "./assets/sprites/boss_mordred_kneel.png"
+    },
+    {
+      "key": "bg_moonlit",
+      "url": "./assets/sprites/bg_moonlit.png"
+    },
+    {
+      "key": "bg_throne",
+      "url": "./assets/sprites/bg_throne.png"
+    },
+    {
+      "key": "env_arch_crimson",
+      "url": "./assets/sprites/env_arch_crimson.png"
+    },
+    {
+      "key": "env_arch_moon",
+      "url": "./assets/sprites/env_arch_moon.png"
+    },
+    {
+      "key": "env_banner_crimson",
+      "url": "./assets/sprites/env_banner_crimson.png"
+    },
+    {
+      "key": "env_banner_violet",
+      "url": "./assets/sprites/env_banner_violet.png"
+    },
+    {
+      "key": "env_belfry_bell",
+      "url": "./assets/sprites/env_belfry_bell.png"
+    },
+    {
+      "key": "env_bonfire",
+      "url": "./assets/sprites/env_bonfire.png"
+    },
+    {
+      "key": "env_chandelier",
+      "url": "./assets/sprites/env_chandelier.png"
+    },
+    {
+      "key": "env_crate",
+      "url": "./assets/sprites/env_crate.png"
+    },
+    {
+      "key": "env_crystal",
+      "url": "./assets/sprites/env_crystal.png"
+    },
+    {
+      "key": "env_dawn_altar",
+      "url": "./assets/sprites/env_dawn_altar.png"
+    },
+    {
+      "key": "env_gargoyle_statue",
+      "url": "./assets/sprites/env_gargoyle_statue.png"
+    },
+    {
+      "key": "env_rose_window",
+      "url": "./assets/sprites/env_rose_window.png"
+    },
+    {
+      "key": "env_runestone",
+      "url": "./assets/sprites/env_runestone.png"
+    },
+    {
+      "key": "env_throne",
+      "url": "./assets/sprites/env_throne.png"
+    },
+    {
+      "key": "env_urn",
+      "url": "./assets/sprites/env_urn.png"
+    },
+    {
+      "key": "skeleton_walk_0",
+      "url": "./assets/sprites/skeleton_walk0.png"
+    },
+    {
+      "key": "skeleton_walk_1",
+      "url": "./assets/sprites/skeleton_walk1.png"
+    },
+    {
+      "key": "skeleton_walk_2",
+      "url": "./assets/sprites/skeleton_walk2.png"
+    },
+    {
+      "key": "skeleton_walk_3",
+      "url": "./assets/sprites/skeleton_walk3.png"
+    },
+    {
+      "key": "skeleton_walk_4",
+      "url": "./assets/sprites/skeleton_walk4.png"
+    },
+    {
+      "key": "skeleton_walk_5",
+      "url": "./assets/sprites/skeleton_walk5.png"
+    },
+    {
+      "key": "skeleton_windup",
+      "url": "./assets/sprites/skeleton_windup.png"
+    },
+    {
+      "key": "skeleton_attack",
+      "url": "./assets/sprites/skeleton_attack.png"
+    },
+    {
+      "key": "crossbowman_walk_0",
+      "url": "./assets/sprites/crossbowman_walk0.png"
+    },
+    {
+      "key": "crossbowman_walk_1",
+      "url": "./assets/sprites/crossbowman_walk1.png"
+    },
+    {
+      "key": "crossbowman_walk_2",
+      "url": "./assets/sprites/crossbowman_walk2.png"
+    },
+    {
+      "key": "crossbowman_walk_3",
+      "url": "./assets/sprites/crossbowman_walk3.png"
+    },
+    {
+      "key": "crossbowman_walk_4",
+      "url": "./assets/sprites/crossbowman_walk4.png"
+    },
+    {
+      "key": "crossbowman_walk_5",
+      "url": "./assets/sprites/crossbowman_walk5.png"
+    },
+    {
+      "key": "crossbowman_windup",
+      "url": "./assets/sprites/crossbowman_windup.png"
+    },
+    {
+      "key": "crossbowman_attack",
+      "url": "./assets/sprites/crossbowman_attack.png"
+    },
+    {
+      "key": "gargoyle_walk_0",
+      "url": "./assets/sprites/gargoyle_walk0.png"
+    },
+    {
+      "key": "gargoyle_walk_1",
+      "url": "./assets/sprites/gargoyle_walk1.png"
+    },
+    {
+      "key": "gargoyle_walk_2",
+      "url": "./assets/sprites/gargoyle_walk2.png"
+    },
+    {
+      "key": "gargoyle_walk_3",
+      "url": "./assets/sprites/gargoyle_walk3.png"
+    },
+    {
+      "key": "gargoyle_walk_4",
+      "url": "./assets/sprites/gargoyle_walk4.png"
+    },
+    {
+      "key": "gargoyle_walk_5",
+      "url": "./assets/sprites/gargoyle_walk5.png"
+    },
+    {
+      "key": "gargoyle_windup",
+      "url": "./assets/sprites/gargoyle_windup.png"
+    },
+    {
+      "key": "gargoyle_attack",
+      "url": "./assets/sprites/gargoyle_attack.png"
+    },
+    {
+      "key": "halberdier_walk_0",
+      "url": "./assets/sprites/halberdier_walk0.png"
+    },
+    {
+      "key": "halberdier_walk_1",
+      "url": "./assets/sprites/halberdier_walk1.png"
+    },
+    {
+      "key": "halberdier_walk_2",
+      "url": "./assets/sprites/halberdier_walk2.png"
+    },
+    {
+      "key": "halberdier_walk_3",
+      "url": "./assets/sprites/halberdier_walk3.png"
+    },
+    {
+      "key": "halberdier_walk_4",
+      "url": "./assets/sprites/halberdier_walk4.png"
+    },
+    {
+      "key": "halberdier_walk_5",
+      "url": "./assets/sprites/halberdier_walk5.png"
+    },
+    {
+      "key": "halberdier_windup",
+      "url": "./assets/sprites/halberdier_windup.png"
+    },
+    {
+      "key": "halberdier_attack",
+      "url": "./assets/sprites/halberdier_attack.png"
+    }
+  ]
+}

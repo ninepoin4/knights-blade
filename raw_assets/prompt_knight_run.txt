@@ -1,0 +1,24 @@
+subject_definitions:
+<Picture 1> is the character-design sheet of <Subject 1>. It defines identity, armor, helmet, cape, and sword only: tarnished silver-slate gothic plate armor, visored helmet with glowing cyan eye slit, dark leather gauntlets and greaves, tattered crimson cape, and ornate steel longsword with glowing cyan runes.
+<Subject 1> is this knight performing a seamless running loop in the target video. <Picture 1> supplies appearance and weapon design. It does NOT supply the standing 3/4 pose: the reference pose must be discarded and replaced by a pure side-profile run cycle.
+
+summary:
+[reference generation] Generate a seamless 2D side-scrolling game sprite run cycle of <Subject 1> running in place, pure side profile facing right, flat chroma-key green background, crisp cel-shaded game artwork.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for helmet, armor plates, tattered crimson cape, leather boots, and cyan-runed longsword; weak_reference for body pose and camera angle — the 3/4 standing pose and white background are discarded and replaced by a pure 90-degree side profile running in place on solid chroma-key green.
+
+detailed_description:
+Target style: crisp 2D side-scrolling game sprite artwork, flat cel-shaded vector look, bold uniform dark outlines, two-tone solid color blocks, no gradients, no soft shading, no motion blur, no anti-aliasing, no cast shadow, no photographic texture, no text or watermarks.
+
+[Shot 1] Pure 90-degree side view facing right, camera locked completely perpendicular to the movement axis, full body head to boots inside the frame with generous empty margin above head and below feet, horizontally and vertically centered. Body torso stays upright with minimal forward lean, running in place on the exact same spot with identical scale on every frame, never moving across the frame or zooming.
+
+The cyan-runed longsword is held steadily angled downward close beside the right hip so silhouette width stays compact and consistent. 0.00 seconds left leg drives forward and right arm pumps forward; 0.14 seconds legs pass cleanly beneath hips; 0.28 seconds right leg extends forward in full scissor stride while left leg pushes back; alternating smoothly at two full strides per second for six uniform cycles across 3.00 seconds. The tattered crimson cape billows steadily behind the shoulders in sync with each stride. Camera stays 100% locked static with zero pan, tilt, zoom, or cut.
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) filling the entire frame edge to edge, no gradient, no vignette, no floor, no horizon, no cast shadow, no green spill on outlines. Discard the white background from <Picture 1>.
+
+overall_soundscape:
+No sound. Completely silent.
+
+non_diegetic_music:
+No music.

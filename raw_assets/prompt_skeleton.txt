@@ -1,0 +1,27 @@
+subject_definitions:
+<Picture 1> is the character sheet of <Subject 1>, a Skeleton Swordsman in a ragged dark tunic, rusted iron dome helmet, round wooden-iron shield on its back arm, and jagged iron short sword.
+<Subject 1> is this Skeleton Swordsman performing a walking cycle and sword attack in a 2D side-scrolling game sprite animation. <Picture 1> supplies character design and colors only.
+
+summary:
+[reference generation] Generate a pure side-profile 2D game sprite animation of <Subject 1> walking in place and then swinging its sword on a flat chroma-key green background.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for skull face, rusted helmet, ragged tunic, shield, and jagged sword; weak_reference for stance — replaced by a pure side-profile walking loop followed by a clear sword windup and forward slash facing right.
+
+detailed_description:
+Target style: crisp 2D dark-fantasy game sprite artwork, bold uniform dark outlines, flat cel-shaded solid color blocks, two-tone shading, no gradients, no motion blur, no anti-aliasing, no cast shadow, no ground line, no text.
+
+[Shot 1] Pure 90-degree side view facing right, camera completely locked static, full body inside frame with generous green margin on all four sides, horizontally and vertically centered at identical scale throughout.
+
+0.00 to 1.50 seconds: <Subject 1> walks in place on the spot facing right for three uniform stride cycles (two steps per second), bony legs alternating cleanly beneath hips while the ragged tunic sways slightly and sword stays angled low beside the hip.
+1.55 seconds: stops striding and raises its jagged sword high behind shoulder in a clear windup telegraph pose, shield raised forward.
+1.95 seconds: executes a sharp horizontal forward sword slash to the right.
+2.50 to 3.00 seconds: recovers smoothly back to standing combat stance. Camera stays 100% static, zero pan, tilt, zoom, or cut.
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) edge to edge, no gradient, no vignette, no ground, no shadow. Discard the white background from <Picture 1>.
+
+overall_soundscape:
+No sound. Completely silent.
+
+non_diegetic_music:
+No music.

@@ -1,0 +1,24 @@
+subject_definitions:
+<Picture 1> is the character-design sheet of <Subject 1>. It defines identity, armor, helmet, cape, and sword only: tarnished silver-slate gothic plate armor, visored helmet with glowing cyan eye slit, dark leather gauntlets and greaves, tattered crimson cape, and ornate steel longsword with glowing cyan runes.
+<Subject 1> is this knight performing three distinct 2D side-scrolling sword attacks in place in the target video. <Picture 1> supplies armor, cape, and sword appearance only.
+
+summary:
+[reference generation] Generate a crisp 2D game sprite animation of <Subject 1> performing three distinct sword attack poses in pure side profile facing right on a flat chroma-key green background.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for armor, helmet, tattered crimson cape, and cyan-runed longsword; weak_reference for body pose and camera angle — replaced by pure side-profile melee combat stances facing right on solid chroma-key green.
+
+detailed_description:
+Target style: crisp 2D side-scrolling game sprite artwork, flat cel-shaded vector look, bold uniform dark outlines, solid color blocks, no gradients, no motion blur, no anti-aliasing, no cast shadow, no text or watermarks.
+
+[Shot 1] Pure 90-degree side view facing right, camera completely locked static, full body and extended sword completely inside the frame with generous green margin on all four sides, centered horizontally and vertically at a fixed scale.
+
+0.00 seconds: <Subject 1> holds a grounded combat guard stance with blade angled forward. At 0.35 seconds: steps slightly in place and executes a wide horizontal forehand sword slash forward, extending the cyan-runed blade cleanly to the right with a sharp cyan-white crescent slash arc, crimson cape flaring back. At 1.15 seconds: drops slightly into a ready crouch and sweeps the sword in a crisp upward diagonal rising slash. At 2.00 seconds: raises the sword high overhead with both gauntleted hands, then at 2.35 seconds slams down in a heavy overhead cleave ending low forward, returning cleanly to ready stance by 2.95 seconds. Camera stays 100% locked static with zero pan, tilt, zoom, or cut.
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) filling the entire frame edge to edge, no gradient, no vignette, no ground line, no shadow, no green spill on armor edges. Discard the white background from <Picture 1>.
+
+overall_soundscape:
+No sound. Completely silent.
+
+non_diegetic_music:
+No music.

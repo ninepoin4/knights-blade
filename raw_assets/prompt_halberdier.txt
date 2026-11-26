@@ -1,0 +1,27 @@
+subject_definitions:
+<Picture 1> is the character sheet of <Subject 1>, an imposing Obsidian Halberdier heavy knight in dark obsidian plate armor, horned visor helmet, carrying a massive dark rectangular tower shield and a long-hafted iron halberd.
+<Subject 1> is this heavy knight marching in place and delivering a heavy halberd strike in a 2D game sprite animation. <Picture 1> supplies armor, shield, and halberd design only.
+
+summary:
+[reference generation] Generate a pure side-profile 2D game sprite animation of <Subject 1> marching with shield raised and then swinging its halberd on a flat chroma-key green background.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for horned obsidian armor, towering rectangular shield, and long halberd; weak_reference for static stance — replaced by heavy armored marching followed by shield opening and halberd cleave facing right.
+
+detailed_description:
+Target style: crisp 2D dark-fantasy game sprite artwork, bold uniform dark outlines, flat cel-shaded solid color blocks, no gradients, no motion blur, no anti-aliasing, no cast shadow, no ground line, no text.
+
+[Shot 1] Pure 90-degree side view facing right, camera completely locked static, full body, horns, shield, and halberd blade completely inside frame with generous green margin on all four sides, horizontally and vertically centered at identical scale.
+
+0.00 to 1.50 seconds: <Subject 1> marches heavily in place facing right for two deliberate armored step cycles, tower shield held steadily upright in front and halberd held angled close beside torso.
+1.55 seconds: pulls shield slightly back and lifts the long halberd high above shoulder in a heavy windup pose.
+2.05 seconds: drives the halberd downward and forward to the right in a powerful sweeping cleave.
+2.55 to 3.00 seconds: pulls weapon and tower shield cleanly back into guarded stance. Camera stays 100% static, zero pan, tilt, zoom, or cut.
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) edge to edge, no gradient, no vignette, no ground, no shadow. Discard the white background from <Picture 1>.
+
+overall_soundscape:
+No sound. Completely silent.
+
+non_diegetic_music:
+No music.

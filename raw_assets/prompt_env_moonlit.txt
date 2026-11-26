@@ -1,0 +1,9 @@
+integrated_multimodal_description:
+[Shot 1] Lush 16-bit dark-fantasy Castlevania / Blasphemous style 2D pixel-art panoramic castle night background illustration, completely locked static camera, zero pan, zero tilt, zero zoom, zero character or living creature, no foreground ground floor, no text or watermarks.
+
+Composition:
+Upper half: Deep nocturnal indigo-slate storm sky dotted with crisp stars, layered drifting charcoal-blue cloud banks framing a grand luminous pale silvery-cyan full moon positioned at upper-right.
+Middle horizon: Towering ruined gothic dark-stone cathedral spires, flying buttresses, pointed arched viaducts, twisted bare mountain pines, cracked rose windows, and faint warm amber torch windows gleaming inside distant abbey towers across jagged obsidian crags.
+Lower horizon: Cool silvery-blue valley mist rolling through lower fortress battlements and distant castle walls, balanced cleanly across left and right edges for seamless horizontal side-scrolling backdrop use.
+
+Style: Crisp hand-crafted 2D dark-fantasy game background art, distinct pixel-art shading clusters, coherent midnight blue, slate, silvery moonbeam cyan, and faint warm ember highlights.

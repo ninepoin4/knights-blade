@@ -1,0 +1,22 @@
+subject_definitions:
+<Picture 1> is the character sheet of <Subject 1>, "Mordred, The Obsidian Warden", a towering cursed knight boss wearing jagged obsidian-black and dark gunmetal gothic plate armor, horned dark-iron crown helmet with glowing crimson eye slit, tattered dark violet-crimson war cloak, and wielding a massive obsidian greatsword carved with glowing crimson rune cracks.
+<Subject 1> is this boss knight performing a heavy armored marching cycle, a low horizontal sword thrust lunge, a horizontal cross-cleave sweep, and a parried recoil stagger in a 2D game sprite animation. <Picture 1> supplies complete armor, horned crown helm, cape, and crimson-runed greatsword design.
+
+summary:
+[reference generation] Generate a pure 90-degree side-profile 2D game boss sprite animation of <Subject 1> facing left on a completely flat chroma-key bright green (#00FF00) background performing distinct combat poses: armored walk cycle, forward sword lunge, horizontal cleave, and parry stagger.
+
+retention_analysis:
+<Picture 1> for <Subject 1>: fully_preserved for jagged obsidian gothic plate armor, horned crown helmet with glowing crimson eye slit, violet-crimson cloak, and crimson-runed obsidian greatsword; weak_reference for static standing pose — replaced sequentially by heavy marching, forward lance thrust, horizontal sweep cleave, and backward parry stagger facing left.
+
+detailed_description:
+Target style: crisp 2D dark-fantasy game boss sprite artwork, bold uniform dark outlines, flat cel-shaded color blocks, minimal two-tone shading, no gradients, no soft glow haze, no motion blur, no anti-aliasing, no cast shadow, no ground line, no text or watermarks.
+
+[Shot 1] Pure 90-degree side profile facing left, locked static full-body shot with generous uniform bright green margin on all four sides, horizontally and vertically centered at identical scale throughout.
+
+0.00 to 1.35 seconds: <Subject 1> marches menacingly in place facing left with heavy deliberate armored strides (two heavy steps per second), greatsword held heavy angled downward at his side while crimson-violet cloak billows rhythmically behind.
+1.40 to 1.65 seconds: <Subject 1> drops low into a coiled crouch facing left, drawing the crimson-runed greatsword straight back horizontally at waist height aiming forward like a spear (thrust telegraph windup).
+1.70 to 2.05 seconds: <Subject 1> lunges forward violently in place in a low aerodynamic side profile, extending the massive greatsword completely horizontally forward to the left with armor leaned forward.
+2.15 to 2.55 seconds: <Subject 1> pivots into a wide low horizontal backhand sweeping cleave from hip height forward to the left with full shoulder extension.
+2.65 to 3.00 seconds: <Subject 1> snaps backward off-balance into a wide stunned stagger recoil pose (chest thrown upward, helmet tilted back, sword arm flung high behind, front knee raised slightly as if parried).
+
+Background: one completely uniform flat chroma-key bright green (#00FF00) edge to edge, no floor, no horizon, no cast shadow.
